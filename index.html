@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <header>
+        <p class="eyebrow">Projeto front-end</p>
+        <h1>Task Manager</h1>
+        <p>Organize tarefas, marque como concluídas e salve tudo no navegador.</p>
+      </header>
+
+      <form id="task-form" class="task-form">
+        <input id="task-input" type="text" placeholder="Digite uma tarefa" maxlength="80" />
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">Todas</button>
+        <button class="filter" data-filter="pending">Pendentes</button>
+        <button class="filter" data-filter="done">Concluídas</button>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+
+      <footer class="footer">
+        <span id="task-count">0 tarefas</span>
+        <button id="clear-done" class="danger">Limpar concluídas</button>
+      </footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
